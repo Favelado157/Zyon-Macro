@@ -12,7 +12,7 @@ except ImportError:
 
 APP_NAME = "Zyon Macro"
 DATA_FOLDER = "GhosttzzKBot"  # Preserve existing recordings and settings.
-VERSION = "1.4.3"
+VERSION = "1.4.4"
 BASE_DIR = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("LOCALAPPDATA", str(BASE_DIR))) / DATA_FOLDER if sys.platform == "win32" else BASE_DIR
 CONFIG_DIR = DATA_DIR / "config"
